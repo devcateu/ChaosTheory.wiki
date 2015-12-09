@@ -1,12 +1,12 @@
 Welcome to the ChaosTheory wiki!
 
 ### Założenia projektu
-Projekt może zostac w calosci wykonany w JAVA
-Na bazie mają zapisać sie wyniki oraz dane wejściowe do algorytmów
-Dane wejściowe do algorytmów mają być podawane w postaci pliku  !!!  CSV albo Excel - wiadomo że wybieramy CSV
-Admin ma prawo blokować zwykłych userów
-Użytkownikowi po obliczeniach wyswietla sie obrazek reprezentujacy jego obliczenia jakis atraktor czy cokolwiek innego.
-User ma prawo zmieniać hasło
+* Projekt może zostac w calosci wykonany w JAVA
+* Na bazie mają zapisać sie wyniki oraz dane wejściowe do algorytmów
+* Dane wejściowe do algorytmów mają być podawane w postaci pliku  !!!  CSV albo Excel - wiadomo że wybieramy CSV
+* Admin ma prawo blokować zwykłych userów
+* Użytkownikowi po obliczeniach wyswietla sie obrazek reprezentujacy jego obliczenia jakis atraktor czy cokolwiek innego.
+* User ma prawo zmieniać hasło
 
 ### Pytania które chcemy im zadać
 Czy można upgradować JAVA
