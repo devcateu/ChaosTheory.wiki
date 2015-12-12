@@ -17,4 +17,31 @@ java version "1.6.0"
 OpenJDK  Runtime Environment (build 1.6.0-b09)
 OpenJDK 64-Bit Core VM (build 1.6.0-b09, interpreted mode)
 
+### Informacje uzyskane na konsultacjach:
+
+Fraktale odpadają bo jest dużo gotowych bibliotek
+
+##Wybrać jakieś elementy teorii chaosu:
+atraktory (np badanie atraktorów atraktorami Lorentza)
+współczynniki
+wykładniki  (np. laplonowa )
+
+Na razie mamy uruchomić to lokalnie
+Diagramy UML
+
+##Zrobić implementacje dla wybranych elementów teorii chaosu w postaci systemu internetowego(aplikację webową) kod wykonuje po stronie serwera:
+(podobnie jak np. Maximum Likelihood Estimation )
+- ktoś ma możliwość wejścia na stronę www.
+- wybrania zagadnienia
+- wrzucenia tam swoich danych (rejestracja użytkownika) (np. w pliku .CVS)
+- wybiera sobie zaprogramowany przez nas algorytm z zakresu teorii chaosu
+- dostaje plik, zapisanie wyników
+- ma być też jakaś prezentacja działającego przykładu
+- sprawdzanie jakości generatorów liczb losowych (chcemy określić czy coś jest bardzo czy malo uporządkowane, na podstawie badania atraktorów )
+- chcemy przewidzieć jako coś się będzie rozwijać (metody rozrostu populacji - jak coś będzie się rozrastać)
+
+##Literatura:
+Teoria chaosu dla odważnych 
+Teoria chaosu implementacje w praktyce wyd. Helion
+
 
